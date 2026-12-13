@@ -6,31 +6,31 @@ cask "xrc-relay" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "e4188a43b0efcfa86f6e334aacc302df479bb509a96a4f3f601ceef4a287ef1d"
+      sha256 "267a830797ce47cb1c41269efa0cfb4f65a87a9e5aac2694f02b2ad85be93aa7"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0ea782f194533e51c6eba1ca27291c8100be2fe2b66d9d47d01fccd99e9baa21"
+      sha256 "9c6f9960306ac0cc32e15a0c2a7e106e7ea159678b68eca00010aada56cd9792"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5b6f0536f1a0b3f1e9009fc9ba3bfa1dedd11b0e8fea71c9785e522c37690ce5"
+      sha256 "bb53e01fbb652c42ccac28c2140644d9229d5d0b5a4e37bccc897dd5c1751602"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d7bcae1071414d32ad660034c1f2e17a326d1b4f03f0bcba965bd79078b05708"
+      sha256 "ce34a1b7e30cf9069447048268ff5796f9ff0c35490c469235fd8a312cb6791e"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc-relay"
-  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Version 0.x, not cleared for customer data"
+  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Beta, security review still open"
   homepage "https://github.com/xtoolsio/xTools"
 
   livecheck do
@@ -42,6 +42,6 @@ cask "xrc-relay" do
   zap :not_required
 
   caveats <<~EOS
-    Version 0.x, published before the independent security review: not cleared for customer data. Use it on lab machines only.
+    Beta, security review still open: xRemoteControl/docs/beta.md lists the findings not yet fixed and how to report a problem.
   EOS
 end
