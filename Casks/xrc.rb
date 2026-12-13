@@ -6,31 +6,31 @@ cask "xrc" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "8a9c6a5fa229de598200d5344981ef6168704e4105df38570d002dbca130e20f"
+      sha256 "f35d1bb4e4d625594044cb527c4fb93bc4ab64f8cb6748c511350668b9757bc7"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1f8ed4be4479973320fab3d763eaa41bd5dda26c296f29b8a2f4e6bbace45370"
+      sha256 "8027cebdbe811a8fb4f5f93e057ce729a9540159747a77897b5a7567eb18ab84"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ff0ff80bb8e05906ccaf8ac8cd85d69a23334047c18d636d666bf645a44e7225"
+      sha256 "727d3b030614fb112ef97ae116b024a7517474dd2e0371c626b2d7fbe15815b6"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "383568549130e69e3b2b4ffb979864748bbf2b3529892c1dfb17d44b591995da"
+      sha256 "2fa27e2f20b683ae62d160b30a997aa941920d3e6ac9a19c27b41d19c6cad4ab"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc"
-  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Version 0.x, not cleared for customer data"
+  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Beta, security review still open"
   homepage "https://github.com/xtoolsio/xTools"
 
   livecheck do
@@ -42,6 +42,6 @@ cask "xrc" do
   zap :not_required
 
   caveats <<~EOS
-    Version 0.x, published before the independent security review: not cleared for customer data. Use it on lab machines only.
+    Beta, security review still open: xRemoteControl/docs/beta.md lists the findings not yet fixed and how to report a problem.
   EOS
 end
