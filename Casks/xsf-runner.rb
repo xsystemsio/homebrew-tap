@@ -6,22 +6,22 @@ cask "xsf-runner" do
     end
   end
 
-  version "0.5.3"
+  version "0.5.4"
 
   on_macos do
     on_arm do
-      sha256 "4ff5157f1885fe37041e5f661239f8a52be0782a60f37d1933148b4e0076b6a4"
+      sha256 "404535fb2e747025a0435bfa72f687a5c25c3b0eb43e67d31f9549f4f3210dfd"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xsf-runner/v#{version}/xsf-runner_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "43843132877952af6017b741102461a08a02ab20cdef8b9f8fa78ea6f5272d74"
+      sha256 "94aabd777256fd789ab1d8164ae57d544b3d3f61d091d285555e7852eace3498"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xsf-runner/v#{version}/xsf-runner_#{version}_darwin_amd64.tar.gz"
     end
   end
 
   name "xsf-runner"
   desc "xsf-runner - reports the agent sessions of this Mac to xProjects"
-  homepage "https://github.com/xtoolsio/xTools"
+  homepage "https://github.com/xsystemsio/xTools"
 
   livecheck do
     skip "Auto-generated on release."
