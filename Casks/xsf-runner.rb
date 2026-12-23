@@ -6,15 +6,15 @@ cask "xsf-runner" do
     end
   end
 
-  version "0.5.4"
+  version "0.5.5"
 
   on_macos do
     on_arm do
-      sha256 "404535fb2e747025a0435bfa72f687a5c25c3b0eb43e67d31f9549f4f3210dfd"
+      sha256 "d22fec62e840a9016eb4f3690b9d8cf3b182613d0080abdc5eb1a3e2895fe96a"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xsf-runner/v#{version}/xsf-runner_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "94aabd777256fd789ab1d8164ae57d544b3d3f61d091d285555e7852eace3498"
+      sha256 "0fcedb023b5e070b59326e6975e36f487716139c85508683b9516d3a7539131f"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xsf-runner/v#{version}/xsf-runner_#{version}_darwin_amd64.tar.gz"
     end
   end
