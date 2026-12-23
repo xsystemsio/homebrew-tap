@@ -6,31 +6,31 @@ cask "xrc" do
     end
   end
 
-  version "0.3.6"
+  version "0.3.7"
 
   on_macos do
     on_arm do
-      sha256 "1a68fa2a16027b76518e316aa1013fbc0b8eceec69b9855da4fdadfb7fcd0e0c"
+      sha256 "e2d2fd8fcb26c33cd60fba479702037558a74f041361b3590944a6be8172bcdc"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ec9748c2b3e4f7be42b07ef0250a59dd0b69fe723b8d6e03a8e6b12392241c14"
+      sha256 "a04d6da0c274573746a5b695fa529feb01d9212bc7be25b636653126cf68aa42"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "912cd39599f9436dd858f8d43c291ba27f106f4fc1bdea6a072963c005ee10f0"
+      sha256 "99c365127316abb5faaefa166ec8bda6d408dc1c3590ff3b214727178a5fb0ad"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "13f243f375d82f09d5b720e9604056624282aad7d0a9ec6af0e70a56d79ae047"
+      sha256 "c45c3319a6bff6b27356a955d12a01c68ecbafb20b55ddc7eddf807c018c5bb7"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc"
-  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Beta, security review still open"
+  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Beta: limits and any open findings are in xRemoteControl/docs/beta.md"
   homepage "https://github.com/xtoolsio/xTools"
 
   livecheck do
@@ -41,7 +41,7 @@ cask "xrc" do
 
   zap :not_required
 
-  caveats <<~EOS
-    Beta, security review still open: xRemoteControl/docs/beta.md lists the findings not yet fixed and how to report a problem.
+  caveats <<~'EOS'
+    Beta: limits and any open findings are in xRemoteControl/docs/beta.md, with how to report a problem.
   EOS
 end
