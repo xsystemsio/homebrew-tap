@@ -6,32 +6,32 @@ cask "xtasks" do
     end
   end
 
-  version "0.14.1"
+  version "0.14.2"
 
   on_macos do
     on_arm do
-      sha256 "640f2c62b0f3f7016e244afd76d3e73eec6eee5411cd9acc7785031756fb9d7c"
+      sha256 "ee4aa4aa6f630acf7e07af57b4e0f2b8d7fd05420669fe9a36380f64e19dd636"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "88a0edfe521ec492ad3c98decfcad546893d084b263a420fcd84530dc95a6b2f"
+      sha256 "c3642a4f9cc3757e1afdc3e7446a5b871e83b913653fbf55ba00eb09c57f893c"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "59d04662bb838408890df55327ed4e0a3f083298850e92e78b6e598b5e3a2a40"
+      sha256 "1c205942833fca38b38f0f790902308942405778fc1e5e1a33ff227e13c974e4"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7174f34acf01b01f004c527267cda9bd34bf0faed9160bb38fed2148d104c237"
+      sha256 "8c85a6f31b5c27d646989aa73100b960592bd2f2953d203df5f762258307c6f8"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xtasks/v#{version}/xtasks_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xtasks"
   desc "xtasks - agent-facing CLI for the xTasks task tracker"
-  homepage "https://github.com/xtoolsio/xTools"
+  homepage "https://github.com/xsystemsio/xTools"
 
   livecheck do
     skip "Auto-generated on release."
