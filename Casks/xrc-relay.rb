@@ -6,31 +6,31 @@ cask "xrc-relay" do
     end
   end
 
-  version "0.3.6"
+  version "0.3.7"
 
   on_macos do
     on_arm do
-      sha256 "b3417686eb33941c4300bb49c40fc9a756d7af0346a92d288d0f3be9297ea502"
+      sha256 "218ff61f9f576fc7d77f685e7c1fad3967956911cfb5033e953c4a0f17900042"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d38f6981522ccb7c268bff0f6909eb838e9474d55eeb5802c0b1161b9a16c424"
+      sha256 "8b279d4f9de8a3c5ce651ff37fb996d289d782150d7092c746d3664087f0ac8d"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f64fe5dfe5bfc79873aab66bf4459840af938d51497f027eec105d5aef7201e2"
+      sha256 "2f49e7e760b3a0d5b13d68c2951e1b672f4c406681da2d38a743ea0c9324de35"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6a22d424fd8446db2d6bb9410b8baf3a7c4b8f3ec4b70d8042229c4e30a9bd0b"
+      sha256 "6308a93499f5ffa8f7fb1193a529161b6d492987392452edecc7321880047e1a"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc-relay"
-  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Beta, security review still open"
+  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Beta: limits and any open findings are in xRemoteControl/docs/beta.md"
   homepage "https://github.com/xtoolsio/xTools"
 
   livecheck do
@@ -41,7 +41,7 @@ cask "xrc-relay" do
 
   zap :not_required
 
-  caveats <<~EOS
-    Beta, security review still open: xRemoteControl/docs/beta.md lists the findings not yet fixed and how to report a problem.
+  caveats <<~'EOS'
+    Beta: limits and any open findings are in xRemoteControl/docs/beta.md, with how to report a problem.
   EOS
 end
