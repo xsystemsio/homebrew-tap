@@ -6,31 +6,31 @@ cask "xrc" do
     end
   end
 
-  version "0.3.9"
+  version "0.3.11"
 
   on_macos do
     on_arm do
-      sha256 "e2cc64139a373e65f16b7624a3bd2d6da77552f2a330320554bb0be47a4d60e4"
+      sha256 "df31d9bc21d77dad46e2dd1f5c2c5a09b26dd791164403c1546a71a7bb26b28d"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4ded65e299c3a7a6938da96c4909c30bb1287e21d24abe63e2b3db4cbc2afa46"
+      sha256 "941bde914d4eeee384aebd309262d300b8480a477883d8f995afcadc182d8cc9"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "75dad2dac393e7e7640f0768bd546bb9b0bc95306d8da427049b92396531e1f4"
+      sha256 "2cce37c80e22955ceba22e7cfa2d1061fab0a17725fcc8f50b5deb2fe742164e"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "296b47f84dad65dbacf05623384d515a5e5bbd8581d6272a470618599980ab81"
+      sha256 "e84a2cf5ac78c488e728680479d78334758d2af57409a4cc95d09d9f6f4a4f0a"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc"
-  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Beta: limits and any open findings are in xRemoteControl/docs/beta.md"
+  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Known limits: xRemoteControl/docs/known-limits.md"
   homepage "https://github.com/xtoolsio/xTools"
 
   livecheck do
@@ -44,6 +44,6 @@ cask "xrc" do
   zap :not_required
 
   caveats <<~'EOS'
-    Beta: limits and any open findings are in xRemoteControl/docs/beta.md, with how to report a problem.
+    Known limits: xRemoteControl/docs/known-limits.md, with how to report a problem.
   EOS
 end
