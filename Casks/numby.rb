@@ -6,25 +6,25 @@ cask "numby" do
     end
   end
 
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
-      sha256 "458e8206fea42f611be7be0ceabebe7d05c91eae4b2d6e14f8b3018abf0617f9"
+      sha256 "ccebe529e571397b286abcfbf80677a6736acaf8f8de69f40b4bbb4ca451e33f"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v#{version}/numby_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1434c0273076c73feb100564e98316c36d68afb3be25997d4802dd3411d3a2de"
+      sha256 "ac577fafed5436ddde8040565d2618d06d330ba48789989fafd65783a8fdda61"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v#{version}/numby_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2d251a2d4f9a623e03053e5bcb12f81e56248350eb68682a90b5c4d8a429509f"
+      sha256 "279272555b8aa4cfba558b55595f7ed50ec2518cf4163770bcb7dbee8c211c43"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v#{version}/numby_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "df7d10ba5543eab168ad40dc56f88553c323db2d17d84f091cc74e597a4dc764"
+      sha256 "a6b5b36f089f6d6894d3027dc36cada3674f0fe0c716baff4d7c77a4362fe67a"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/numby/v#{version}/numby_#{version}_linux_amd64.tar.gz"
     end
   end
