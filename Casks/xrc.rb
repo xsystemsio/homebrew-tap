@@ -3,28 +3,30 @@ cask "xrc" do
   postflight_steps do
     on_macos do
       run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/xrc"]
+      run "{{staged_path}}/xrc", args: ["completion", "install", "zsh", "--from-homebrew"], must_succeed: false, print_stdout: true, writable_paths: ["~"]
+      run "{{staged_path}}/xrc", args: ["completion", "install", "bash", "--from-homebrew"], must_succeed: false, print_stdout: true, writable_paths: ["~"]
     end
   end
 
-  version "0.3.11"
+  version "0.3.12"
 
   on_macos do
     on_arm do
-      sha256 "df31d9bc21d77dad46e2dd1f5c2c5a09b26dd791164403c1546a71a7bb26b28d"
+      sha256 "23bd9dbdedd72d0388230514cce52d6ef0105b6564135d4219b1c9bdc600edbe"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "941bde914d4eeee384aebd309262d300b8480a477883d8f995afcadc182d8cc9"
+      sha256 "dabe409429a1b64e872a7e4e30e5b6903bed5f333c40ebab9d93532578a5eaf7"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2cce37c80e22955ceba22e7cfa2d1061fab0a17725fcc8f50b5deb2fe742164e"
+      sha256 "116703741ea37ab671689e8d2098cc5f68534d239ffe25c73590701538ad3993"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e84a2cf5ac78c488e728680479d78334758d2af57409a4cc95d09d9f6f4a4f0a"
+      sha256 "ad50d03592e009482d358f44bee8f0400bf14f473165445d880887b805fa2e23"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -44,6 +46,6 @@ cask "xrc" do
   zap :not_required
 
   caveats <<~'EOS'
-    Known limits: xRemoteControl/docs/known-limits.md, with how to report a problem.
+    Known limits: xRemoteControl/docs/known-limits.md, with how to report a problem. Tab completion: xrc completion --help
   EOS
 end
