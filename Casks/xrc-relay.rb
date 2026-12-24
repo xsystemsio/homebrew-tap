@@ -6,31 +6,31 @@ cask "xrc-relay" do
     end
   end
 
-  version "0.3.9"
+  version "0.3.11"
 
   on_macos do
     on_arm do
-      sha256 "af8b20b1e2b2a99674285f98bf68deac5a26e859a3965c32254fa17f41726a9e"
+      sha256 "f6a4309c710c88a517a4bbf1fd8be838d52023a645203de07795b650826fd4ad"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a4160632054a1b1fea2416e65ee8901268750852e997c0fc20fe86fddcece3c"
+      sha256 "c43f0fa0207ee6832725f88ed20398114a89470815967ad42612fb5bea4eaac0"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "805b2b52c7a607074b823316f554f4e4b14dfad956c1e1e14fdc9806ceb6ad28"
+      sha256 "f3bf01a006e29c4220801fd338b1b7fa7261a4c2bf4f53bf1ec220bbf8528800"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c7d192321e3f58e9162e09831c72d66f08e2b1c8ebddb66c60643b03fed5f476"
+      sha256 "01e62cffdb465f48c05d058dfc2dc8c06f989770cd43537805de0ec7e364df3f"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc-relay"
-  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Beta: limits and any open findings are in xRemoteControl/docs/beta.md"
+  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Known limits: xRemoteControl/docs/known-limits.md"
   homepage "https://github.com/xtoolsio/xTools"
 
   livecheck do
@@ -42,6 +42,6 @@ cask "xrc-relay" do
   zap :not_required
 
   caveats <<~'EOS'
-    Beta: limits and any open findings are in xRemoteControl/docs/beta.md, with how to report a problem.
+    Known limits: xRemoteControl/docs/known-limits.md, with how to report a problem.
   EOS
 end
