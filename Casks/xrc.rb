@@ -20,25 +20,25 @@ cask "xrc" do
     end
   end
 
-  version "0.3.29"
+  version "0.3.30"
 
   on_macos do
     on_arm do
-      sha256 "646bf3b53797f8c99b503eb9d491b67945823e8f6316087f24ee0b10d9574648"
+      sha256 "57a1d38768d3e60092743035bc167af12ce652e2a5a0bbb96547d9ae2e9c565c"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "11c5f8b82187c92188136e2e0fdff13c42a2a06a9e45fb7d5a88b607eeb36714"
+      sha256 "199ba38cea0de32ddeff5e4ce5bd602030416136d48caae92835a201b2a29900"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9a422e4aafaca6fba7270f77141728e728722ccf24346247950ba9d5b2b144aa"
+      sha256 "890784cd5a88f89f561cf5384ad3514324e80ff1ddf620bbea8a07ef1ae005b0"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "06451fbc22c8394918be85124c41e464016eab4b35c7415a41d119988d3cd19f"
+      sha256 "9c409151f6a77ae264f17f7061447a7573855bbe65572a48d9d9cc11e51d633c"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
