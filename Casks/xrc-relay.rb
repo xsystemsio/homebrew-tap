@@ -6,25 +6,25 @@ cask "xrc-relay" do
     end
   end
 
-  version "0.3.38"
+  version "0.3.39"
 
   on_macos do
     on_arm do
-      sha256 "8eea0423af40917ce19e023cd93b3038e6eaf2f393639d576ba679c603a491a3"
+      sha256 "ee28526c69a40d68d5c34d9c2b900ff5b93d7f9c5e4bfc6cac3e40c2d4db1d07"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e771d813d99c3f57d3edb7ab62a4a23b603120a39aba60d29825463db09981bd"
+      sha256 "c7e08cf73d3f9b8e7018a50ec8aa2768b88bfccea4d522cbc4eabd4cc551e559"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6197e9ff5dbddf52ec9649667f6a8d5ef92362fd9be7f268a7d10d8a3ad4c4d5"
+      sha256 "1018584406822f79ef3e47be32ab595a8ea965ef7cbbf89fd680da189007d6bc"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c70aff18d75e4b0be131121ad1ffc017e09f32d59c01d88ae840162d8b91c64b"
+      sha256 "67b89b6d3ad2740840bfa3bfdb519cf7d7bf56a00a04abe0fc12b59afd1a685b"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_amd64.tar.gz"
     end
   end
