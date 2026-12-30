@@ -6,32 +6,32 @@ cask "xrc-relay" do
     end
   end
 
-  version "0.3.39"
+  version "0.3.40"
 
   on_macos do
     on_arm do
-      sha256 "ee28526c69a40d68d5c34d9c2b900ff5b93d7f9c5e4bfc6cac3e40c2d4db1d07"
+      sha256 "7b04235c1ee0c45aeeeb63545f6d6498aa0c4a5cbfed85df47f23dead97969ca"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c7e08cf73d3f9b8e7018a50ec8aa2768b88bfccea4d522cbc4eabd4cc551e559"
+      sha256 "45ec46a38e366221454b41412c1e466967dd1251a45e54c7da2fc5cfc552aafb"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1018584406822f79ef3e47be32ab595a8ea965ef7cbbf89fd680da189007d6bc"
+      sha256 "96c7b7b110ed5c759db899431942088efc49c65363fdcb932564105c3cb273c4"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "67b89b6d3ad2740840bfa3bfdb519cf7d7bf56a00a04abe0fc12b59afd1a685b"
+      sha256 "411439dc5222051f2acdce80edfd0c8d8ad4db62b6bfdcdab29199c0a432846f"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc-relay"
   desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Known limits: xRemoteControl/docs/known-limits.md"
-  homepage "https://github.com/xtoolsio/xTools"
+  homepage "https://github.com/xsystemsio/xTools"
 
   livecheck do
     skip "Auto-generated on release."
