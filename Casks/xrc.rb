@@ -20,32 +20,32 @@ cask "xrc" do
     end
   end
 
-  version "0.3.39"
+  version "0.3.40"
 
   on_macos do
     on_arm do
-      sha256 "7bf475c4c4af73c859606511cb4c24f498188de99d79b2f6b011f6baf6f53323"
+      sha256 "40daf5af869241690f192c10726514001e6d9ee3da7395a30fc714ab15da5d60"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3ce07c042ff215d4f2535db20de1873e1a02a0f13f42900366bf153417a75959"
+      sha256 "526e8e4bca521d4a1ebe222873fed527e1db451a1e90d1249de66b8d97f1e5e9"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5fd844fe6db9bd64680217eee4199be814c60c7b15863b3c21eb48a70fdc9e8d"
+      sha256 "5e65b0bf6d1761756c862f3ae83c06619b58cfc3c0dc609725df46aea10decd8"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1b9686827b27b91068078a8ce18f40f508ddf1f30a4ae9f09e23492742081dae"
+      sha256 "38593d84652c317fef423078e48b33890683b98af80add66c8068efbb0245ee5"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc"
   desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Known limits: xRemoteControl/docs/known-limits.md"
-  homepage "https://github.com/xtoolsio/xTools"
+  homepage "https://github.com/xsystemsio/xTools"
 
   livecheck do
     skip "Auto-generated on release."
