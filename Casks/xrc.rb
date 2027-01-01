@@ -20,32 +20,32 @@ cask "xrc" do
     end
   end
 
-  version "0.3.41"
+  version "0.3.42"
 
   on_macos do
     on_arm do
-      sha256 "e9da0310bc11e55f04c5dca07becaaa1247ca7591dcf2cd959c21faa12f2a96d"
+      sha256 "724969ad10fdeed991b40d991fe313eaf0ad04117849048a0d221e3edb00bd05"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d3effac4663950fe8c4198aeae212b17d2b3378b58ab9c14727566bf862953b4"
+      sha256 "3e8d291f8879a78d6b2516d5c6822f56699f83d7a09787c6030282a8c3c66eb4"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d7dacb43c9f84c2cff1c9b3cc0b4507c22b94190eb101d77cb843ceac5db30a3"
+      sha256 "6308099333a336d5444ca827f91c6c6f5b09e99a882cd877543e4be2e62a6004"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "202dbf32e2955b0e9bec2a4464abcd8bb4dccd97f47a53710522c056f4df9186"
+      sha256 "c5bb1daf2da1ee3bad5fbed4373a435df92dde51777317cc4f9513e72250cd86"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc"
-  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Known limits: xRemoteControl/docs/known-limits.md"
-  homepage "https://github.com/xsystemsio/xTools"
+  desc "xrc - run commands and move files on enrolled Windows hosts, encrypted end to end. Known limits: ask xSystems"
+  homepage "https://xremotecontrol.com"
 
   livecheck do
     skip "Auto-generated on release."
@@ -58,6 +58,6 @@ cask "xrc" do
   zap :not_required
 
   caveats <<~'EOS'
-    Known limits: xRemoteControl/docs/known-limits.md, with how to report a problem. Tab completion: xrc completion --help
+    Known limits and how to report a problem: ask xSystems - Tab completion: xrc completion --help
   EOS
 end
