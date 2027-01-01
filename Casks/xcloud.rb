@@ -6,25 +6,25 @@ cask "xcloud" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "4bf541842074ad9e7d58bc4c4e160cb07413cd111bf01ea3200e20abc45b259b"
+      sha256 "b9a4e7a854482f0b36edd6ae6da120dbed8a96951aff1f6880ed435f29e262f2"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v#{version}/xcloud_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f06d337dec90146ef115a64bb1fd8e73d64c64fc12c11ae18f61f7acf0acac7f"
+      sha256 "c641ae3bbe3fe3ee9135c226a214d4509f60106aa7f266ec1c14a34343ba363a"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v#{version}/xcloud_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1cc6a0239bd298a3bdce94b387ba9b602e3d5d5732b084b227e013e8c3dcaa41"
+      sha256 "94cebaf3c76d44a557d2f3faec8e16939799c5655c5f074e7e7989cb31bcf514"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v#{version}/xcloud_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3821ee947de67f92075e1dcfcaf14d2cffd949fb0ca9e6edd2563846c6b09011"
+      sha256 "0967b394967680eed460480f3df9d8f9911cccad94c3b71346f5099f63908808"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xcloud/v#{version}/xcloud_#{version}_linux_amd64.tar.gz"
     end
   end
