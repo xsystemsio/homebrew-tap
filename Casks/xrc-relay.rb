@@ -6,32 +6,32 @@ cask "xrc-relay" do
     end
   end
 
-  version "0.3.41"
+  version "0.3.42"
 
   on_macos do
     on_arm do
-      sha256 "ced19384714c9059f95966161ed8898b7614d40a8b11e1f211960242f073dd73"
+      sha256 "089d287b726ade28d9620fd9addbaa9b4417329e6509fb8d50b4344198d47786"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1b202c4ae9e8cb06ea292e2c84a157fc23d94de2b0ebe21c32f10611d4e7bda3"
+      sha256 "1a6cc68dd08354500783dbcaff723d0124e965e9e574a257df187d01a02cb0dd"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fa4df01a3c6e6fa1b1d6ff1c04fc2582039e5ed9b05a6f304dde0eed3c9de99f"
+      sha256 "44944fc78e53272377438661fba1c42d789539eba908d41674562cda55135b6d"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c2eab24e9424994cced8674fa9c58c3138ef2888007044cf596a1a6c56cb35d1"
+      sha256 "6dac2ef76437af809cf6c41a4883815e7ca4ff3e2b155d82291799f905db65df"
       url "https://xtools-data.sfo3.digitaloceanspaces.com/downloads/xremotecontrol/v#{version}/xrc-relay_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "xrc-relay"
-  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Known limits: xRemoteControl/docs/known-limits.md"
-  homepage "https://github.com/xsystemsio/xTools"
+  desc "xrc-relay - the xRemoteControl relay, which routes ciphertext it cannot read. Known limits: ask xSystems"
+  homepage "https://xremotecontrol.com"
 
   livecheck do
     skip "Auto-generated on release."
@@ -42,6 +42,6 @@ cask "xrc-relay" do
   zap :not_required
 
   caveats <<~'EOS'
-    Known limits: xRemoteControl/docs/known-limits.md, with how to report a problem.
+    Known limits and how to report a problem: ask xSystems
   EOS
 end
